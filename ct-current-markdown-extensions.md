@@ -30,7 +30,7 @@ This is a details block, which does not work in IE/Edge
 
 [VuePress Theme Hope Docs](https://vuepress-theme-hope.github.io/v2/guide/markdown/code-tabs.html)
 
-* [ ] New Framework Support
+* [X] New Framework Support
 
 We could use [`markdown-it-codetabs`](https://www.npmjs.com/package/markdown-it-codetabs) for this.
 
