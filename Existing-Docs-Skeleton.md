@@ -1,0 +1,225 @@
+- ***Launch Manual***
+  - **Getting Started** -> Background info, installing, basic usage
+    - *Why Pulsar?* -> This explains the history of Pulsar, the tech behind it etc.
+      - The Nucleus of Pulsar
+      - The Native Web
+      - JavaScript, Meet C++
+      - Web Tech: The Fun Parts
+      - An Open-Source Text Editor      
+    - *Installing Pulsar* -> Where to download and how to install Pulsar for each OS
+      - (OS Specific install instructions)
+      - Updating Pulsar
+      - Portable Mode
+      - Building Pulsar from Source -> Intentional stub linked to detailed instructions
+      - Proxy and Firewall Settings
+    - *Pulsar Basics* -> Initial user tutorial
+      - Terminology -> Stub link to Glossary (which we never ported)
+      - Command Palette
+      - Settings and Preferences
+      - Open, Modifying, and Saving Files
+      - Opening Directories
+    - *Summary*
+  - **Using Pulsar** -> More detailed usage guide for every day operation
+    - *Pulsar Packages*
+      - Package Settings
+      - Pulsar Themes
+      - Command Line
+    - *Moving in Pulsar*
+      - Additional Movement and Selection Commands
+      - Navigating by Symbols
+      - Bookmarks
+    - *Pulsar Selections*
+    - *Editing and Deleting Text*
+      - Basic Manipulation
+      - Deleting and Cutting
+      - Multiple Cursors and Selections
+      - Whitespace
+      - Brackets
+      - Encoding
+    - *Find and Replace*
+    - *Snippets*
+      - Creating Your Own Snippets
+      - More Info
+    - *Autocomplete*
+    - *Folding*
+    - *Panes*
+    - *Pending Pane Items*
+      - Disabling Pending Pane Items
+    - *Grammar*
+    - *Version Control in Pulsar*
+      - Checkout HEAD Revision
+      - Git Status List
+      - Commit Editor
+      - Status Bar Icons
+      - Line Diffs
+      - Open on GitHub
+    - *GitHub Package*
+      - Initialize Repositories
+      - Clone Repositories
+      - Branch
+      - Stage
+      - Discard Changes
+      - Commit Preview
+      - Commit
+      - Amend and Undo
+      - View Commits
+      - Publish and Push
+      - Fetch and Pull
+      - Resolve Conflicts
+      - Create a Pull Request
+      - View Pull Requests
+      - Open Any Issue or Pull Request
+      - Checkout a Pull Request
+      - View Pull Request Review Comments
+      - Navigate Pull Request Review Comments
+      - Respond to a Pull Request Review Comment
+    - *Writing in Pulsar*
+      - Spell Checking
+      - Previews
+      - Snippets
+    - *Basic Customization*
+      - Configuring with CSON
+      - Style Tweaks
+      - Customizing Keybindings
+      - Global Configuration Settings
+      - Language Specific Configuration Settings
+      - Customizing Language Recognition
+      - Controlling Where Customization is Stored to Simplify Your Workflow
+    - *Summary*
+  - **Hacking the Core** -> In depth guides to building Pulsar, writing packages, themes, grammars etc.
+    - *Building Pulsar*
+      - Requirements and Dependencies
+      - Building and Running the Application
+      - Building Binaries
+    - *Using ppm (Pulsar Package Manager)*
+    - *Hacking on the Core*
+      - Running in Development Mode
+      - Running Pulsar Core Tests Locally
+    - *Tools of the Trade* -> Discussion of JS, CS, CSON, CSS, Less
+    - *The Init File*
+    - *Package: Word Count*
+      - Package Generator
+      - Developing Our Package
+      - Basic Debugging
+      - Testing
+      - Summary
+    - *Package: Modifying Text*
+      - Basic Text Insertion
+      - Add the ASCII Art
+      - Summary
+    - *Package: Active Editor Info*
+       - Create the Package
+       - Add an Opener
+       - Updating the View
+       - Constraining Our Item's Locations
+       - Show Active Editor Info
+       - Serialization
+       - Summary
+    - *Creating a Theme*
+      - Getting Started
+      - Creating a Syntax Theme
+      - Creating a UI Theme
+      - Theme Variables
+      - Development Workflow
+      - Publish your Theme
+    - *Creating a Grammar* -> Atom Tree-Sitter
+      - Getting Started
+      - The Parser
+      - The Package
+      - The Grammar File
+      - Basic Fields
+      - Language Recognition
+      - Syntax Highlighting
+      - Language Injection
+      - Code Folding
+      - Comments
+      - Example Packages
+    - *Creating a Legacy TextMate Grammar*
+      - Getting Started
+      - Creating the Package
+      - Adding PAtterns
+      - Begin/End Patterns
+      - Repositories and the Include Keyword, or How to Avoid Duplication
+      - Where to Go from Here
+    - *Converting from TextMate*
+      - Converting a TextMate Grammar Bundle
+      - Converting a TextMate Syntax Theme
+    - *Publishing*
+      - Prepare Your Package
+      - Publish Your Package
+    - *Iconography*
+      - Overview
+      - Usage
+      - Size
+      - Usability
+    - *Debugging*
+      - Update to Latest Version
+      - Using Safe Mode
+      - Clearing Saved State
+      - Reset to Factory Defaults
+      - Check for Linked Packages
+      - Check for Incompatible Packages
+      - Check Pulsar and Package Settings
+      - Check your Configuration
+      - Check your Keybindings
+      - Check Font Rendering Issues
+      - Check for Errors in the Developer Tools
+      - Find Crash Logs
+      - Diagnose Startup Performance
+      - Diagnose Runtime Performance
+      - Profiling Startup Performance
+      - Check Your Build Tools
+      - Check if your GPU is causing the problem
+    - *Writing Specs*
+      - Creating a New Spec
+      - Asynchronous Specs
+      - Running Specs
+      - Customizing Your Test Runner
+    - *Handling URIs*
+      - Modifying Your package.json
+      - Modifying Your Main Module
+      - Controlling Activation Deferral
+      - Linux Support
+    - *Core URIs*
+      - Cross-Platform Compatibility
+    - *Contributing to Official Pulsar Packages*
+      - Hacking on Packages
+    - *Creating a Fork of a Core Package*
+      - Creating Your New Package
+      - Merging Upstream Changes into Your Package
+    - *Maintaining a Fork of a Core Package*
+      - Step-by-step Guide
+    - Summary
+    - Having Trouble?
+  - **Behind Pulsar**
+    - *Configuration API*
+      - Reading Config Settings
+      - Writing Config Settings
+    - *Keymaps In-Depth*
+      - Structure of a Keymap File
+      - Removing Bindings
+      - Forcing Chromium's Native Keystroke Handling
+      - Overloading Key Bindings
+      - Step-by-Step: How Keydown Events are Mapped to Commands
+      - Overriding Pulsar's Keyboard Layout Recognition
+    - *Scoped Settings, Scopes and Scope Descriptors*
+      - Scope Names in Syntax Tokens
+      - Scope Selectors
+      - Scope Descriptors
+    - *Serialization in Pulsar*
+      - Package Serialization Hook
+      - Serialization Methods
+      - Versioning
+    - *Developing Node Modules*
+      - Linking a Node Module Into Your Pulsar Dev Environment
+    - *Interacting With Other Packages Via Services*
+    - *Maintaining Your Packages*
+      - Publishing a Package Manually
+      - Adding a Collaborator
+      - Transferring Ownership
+      - Unpublish Your Package
+      - Rename Your Package
+    - *Summary*
+  - **FAQ**
+    - *Having Trouble?*
+    - *Common Issues*
