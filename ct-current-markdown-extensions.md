@@ -47,3 +47,21 @@ We could use [`markdown-it-codetabs`](https://www.npmjs.com/package/markdown-it-
 ```markdown
 <!-- @include: filename -->
 ```
+
+Old (current, pre-vpth 2.0.0) syntax is:
+
+```markdown
+@include(filename)
+```
+
+## Footnotes
+
+[VuePress Theme Hope Docs](https://theme-hope.vuejs.press/guide/markdown/footnote.html)
+
+* [ ] New Framework Support
+
+```markdown
+[^Anchor text]
+
+[^Anchor text]:link
+```
