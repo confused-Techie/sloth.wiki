@@ -58,7 +58,9 @@ Old (current, pre-vpth 2.0.0) syntax is:
 
 [VuePress Theme Hope Docs](https://theme-hope.vuejs.press/guide/markdown/footnote.html)
 
-* [ ] New Framework Support
+* [X] New Framework Support
+
+Usage is the same between VuePress and new framework. Only difference being the new framework supports inline notes.
 
 ```markdown
 [^Anchor text]
